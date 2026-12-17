@@ -66272,6 +66272,203 @@
    "motive": [],
    "vazut": "2026-12-17T09:37:00.894584+00:00",
    "notifica": false
+  },
+  "028cfc85cd57906c": {
+   "id": "028cfc85cd57906c",
+   "url": "https://www.citybreak.club/city-break-billund/",
+   "titlu": "City Break Billund – 112€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-17T13:05:14+00:00",
+   "pret": 112.0,
+   "pret_afisat": "112€",
+   "destinatie": "Billund",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 63,
+   "motive": [],
+   "vazut": "2026-12-17T16:02:34.497381+00:00",
+   "notificat": true
+  },
+  "459381af06823a66": {
+   "id": "459381af06823a66",
+   "url": "https://www.citybreak.club/city-break-chisinau/",
+   "titlu": "City Break Chisinau – 95€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-17T13:04:46+00:00",
+   "pret": 95.0,
+   "pret_afisat": "95€",
+   "destinatie": "Diverse destinații",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 70,
+   "motive": [
+    "listă cu mai multe destinații"
+   ],
+   "vazut": "2026-12-17T16:02:34.499744+00:00",
+   "notificat": true
+  },
+  "5ecd6897853dba70": {
+   "id": "5ecd6897853dba70",
+   "url": "https://www.citybreak.club/city-break-istanbul/",
+   "titlu": "City Break Istanbul – 122€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-17T13:03:49+00:00",
+   "pret": 122.0,
+   "pret_afisat": "122€",
+   "destinatie": "Istanbul",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 67,
+   "motive": [
+    "preț mai mic decât în ultimele 30 de zile (înainte 139€)"
+   ],
+   "vazut": "2026-12-17T16:02:34.501535+00:00",
+   "notificat": true
+  },
+  "7526b2f610fc706a": {
+   "id": "7526b2f610fc706a",
+   "url": "https://www.citybreak.club/city-break-bari/",
+   "titlu": "City Break Bari – 104€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-17T13:03:14+00:00",
+   "pret": 104.0,
+   "pret_afisat": "104€",
+   "destinatie": "Bari",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 78,
+   "motive": [
+    "preț mai mic decât în ultimele 30 de zile (înainte 116€)"
+   ],
+   "vazut": "2026-12-17T16:02:34.503381+00:00",
+   "notificat": true
+  },
+  "ca0f1dbac4c41d4e": {
+   "id": "ca0f1dbac4c41d4e",
+   "url": "https://www.citybreak.club/city-break-napoli/",
+   "titlu": "City Break Napoli – 102€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-17T13:02:47+00:00",
+   "pret": 102.0,
+   "pret_afisat": "102€",
+   "destinatie": "Napoli",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 70,
+   "motive": [],
+   "vazut": "2026-12-17T16:02:34.505131+00:00",
+   "notificat": true
+  },
+  "e86306dbe2446c0c": {
+   "id": "e86306dbe2446c0c",
+   "url": "https://www.citybreak.club/city-break-alghero/",
+   "titlu": "City Break Alghero – 140€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-17T13:02:05+00:00",
+   "pret": 140.0,
+   "pret_afisat": "140€",
+   "destinatie": "Alghero",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Mai 2027",
+   "scor": 45,
+   "motive": [],
+   "vazut": "2026-12-17T16:02:34.506700+00:00",
+   "notificat": true
+  },
+  "2f3774785cebeb91": {
+   "id": "2f3774785cebeb91",
+   "url": "https://www.cestee.ro/oferte/descoperiti-frumusetea-ciprului-de-vest-zboruri-ieftine-din-bucuresti-catre-paphos",
+   "titlu": "Descoperă frumusețea Ciprului de Vest. Zboruri ieftine din București către Paphos – 160 lei",
+   "sursa": "Cestee",
+   "sursa_id": "cestee",
+   "publicat": "2026-12-17T14:59:55+00:00",
+   "pret": 31,
+   "pret_afisat": "160 lei",
+   "destinatie": "Paphos",
+   "tip": "zbor",
+   "nopti": null,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "",
+   "scor": 100,
+   "motive": [
+    "preț mai mic decât în ultimele 30 de zile (înainte 36€)"
+   ],
+   "vazut": "2026-12-17T16:02:36.456354+00:00",
+   "notificat": true
   }
  },
  "minime": {
@@ -66288,8 +66485,8 @@
    "ts": "2026-12-03T18:26:37.939235+00:00"
   },
   "paphos|zbor|BUH": {
-   "pret": 36.0,
-   "ts": "2026-11-28T01:29:36.629302+00:00"
+   "pret": 31,
+   "ts": "2026-12-17T16:03:05.063504+00:00"
   },
   "tirana|zbor|BUH": {
    "pret": 35.0,
@@ -67176,8 +67373,8 @@
    "ts": "2026-12-12T18:59:00.291012+00:00"
   },
   "bari|pachet|BUH": {
-   "pret": 116.0,
-   "ts": "2026-11-24T22:43:27.326506+00:00"
+   "pret": 104.0,
+   "ts": "2026-12-17T16:03:05.063531+00:00"
   },
   "reykjavik|zbor|BUH": {
    "pret": 86.0,
@@ -67584,8 +67781,8 @@
    "ts": "2026-12-10T04:41:49.867171+00:00"
   },
   "istanbul|pachet|BUH": {
-   "pret": 139.0,
-   "ts": "2026-12-01T20:51:02.353496+00:00"
+   "pret": 122.0,
+   "ts": "2026-12-17T16:03:05.063546+00:00"
   },
   "basel-mulhouse|zbor|CND": {
    "pret": 181.0,
@@ -68090,6 +68287,18 @@
   "maldive de craciun|zbor|BUH": {
    "pret": 653.0,
    "ts": "2026-12-17T09:37:02.642149+00:00"
+  },
+  "napoli|pachet|BUH": {
+   "pret": 102.0,
+   "ts": "2026-12-17T16:03:05.063521+00:00"
+  },
+  "billund|pachet|BUH": {
+   "pret": 112.0,
+   "ts": "2026-12-17T16:03:05.063538+00:00"
+  },
+  "alghero|pachet|BUH": {
+   "pret": 140.0,
+   "ts": "2026-12-17T16:03:05.063552+00:00"
   }
  },
  "surse_vazute": [
