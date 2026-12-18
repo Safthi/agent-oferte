@@ -68515,6 +68515,218 @@
    ],
    "vazut": "2026-12-17T23:48:37.637050+00:00",
    "notifica": true
+  },
+  "3940da6bc4844527": {
+   "id": "3940da6bc4844527",
+   "url": "https://calatorfaralimite.ro/vacanta-paste-mare-albania-139-zbor-cazare-7z/",
+   "titlu": "Vacanță de PAȘTE la mare în ALBANIA 139€ zbor și cazare, 7 zile",
+   "sursa": "Călător fără limite",
+   "sursa_id": "calatorfaralimite",
+   "publicat": "2026-12-18T01:40:29+00:00",
+   "pret": 139.0,
+   "pret_afisat": "139€",
+   "destinatie": "Albania",
+   "tip": "pachet",
+   "nopti": 7,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "29 Apr-6 Mai 2027",
+   "scor": 89,
+   "motive": [],
+   "vazut": "2026-12-18T02:47:34.743567+00:00",
+   "notificat": true
+  },
+  "91330b5c2f7303a1": {
+   "id": "91330b5c2f7303a1",
+   "url": "https://calatorfaralimite.ro/zboruri-in-basel-elvetia-de-la-29-dus-intors/",
+   "titlu": "Zboruri ieftine în BASEL, ELVEȚIA de la 29€ dus-întors",
+   "sursa": "Călător fără limite",
+   "sursa_id": "calatorfaralimite",
+   "publicat": "2026-12-18T01:02:46+00:00",
+   "pret": 29.0,
+   "pret_afisat": "29€",
+   "destinatie": "Basel, Elveția",
+   "tip": "zbor",
+   "nopti": null,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "5-12 Feb 2027",
+   "scor": 100,
+   "motive": [],
+   "vazut": "2026-12-18T02:47:34.745669+00:00",
+   "notificat": true
+  },
+  "09b3f7c135466e75": {
+   "id": "09b3f7c135466e75",
+   "url": "https://calatorfaralimite.ro/bari-si-alberobello-114-zbor-si-cazare-3-zile/",
+   "titlu": "2 în 1🔥 BARI și ALBEROBELLO 114€ zbor și cazare, 3 zile de weekend",
+   "sursa": "Călător fără limite",
+   "sursa_id": "calatorfaralimite",
+   "publicat": "2026-12-18T00:10:05+00:00",
+   "pret": 114.0,
+   "pret_afisat": "114€",
+   "destinatie": "Bari",
+   "tip": "pachet",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "23-26 Ian 2027",
+   "scor": 72,
+   "motive": [],
+   "vazut": "2026-12-18T02:47:34.746889+00:00"
+  },
+  "0ad562737e244c32": {
+   "id": "0ad562737e244c32",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/BBU-BUD/2027-01-30/2027-02-01/1adults",
+   "titlu": "Budapesta, Ungaria – 32€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-17T05:02:00+00:00",
+   "pret": 32.0,
+   "pret_afisat": "32€",
+   "destinatie": "Budapesta, Ungaria",
+   "tip": "zbor",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "BBU",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "30 ian. – 1 feb. 2027",
+   "data_plecare": "2027-01-30",
+   "data_intoarcere": "2027-02-01",
+   "radar": true,
+   "scor": 100,
+   "motive": [],
+   "vazut": "2026-12-18T02:47:47.774068+00:00",
+   "notifica": false
+  },
+  "e18b6446223b9d94": {
+   "id": "e18b6446223b9d94",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-VIE/2027-02-01/2027-02-04/1adults",
+   "titlu": "Viena, Austria – 49€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-17T16:00:00+00:00",
+   "pret": 49.0,
+   "pret_afisat": "49€",
+   "destinatie": "Viena, Austria",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Ryanair"
+   ],
+   "perioada": "1–4 feb. 2027",
+   "data_plecare": "2027-02-01",
+   "data_intoarcere": "2027-02-04",
+   "radar": true,
+   "scor": 82,
+   "motive": [],
+   "vazut": "2026-12-18T02:47:47.774767+00:00",
+   "notifica": false
+  },
+  "f4620414fe927f5e": {
+   "id": "f4620414fe927f5e",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-STN/2027-03-10/2027-03-13/1adults",
+   "titlu": "Londra, Marea Britanie – 51€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-16T16:11:00+00:00",
+   "pret": 51.0,
+   "pret_afisat": "51€",
+   "destinatie": "Londra, Marea Britanie",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Ryanair"
+   ],
+   "perioada": "10–13 mar. 2027",
+   "data_plecare": "2027-03-10",
+   "data_intoarcere": "2027-03-13",
+   "radar": true,
+   "scor": 80,
+   "motive": [],
+   "vazut": "2026-12-18T02:47:47.774826+00:00",
+   "notifica": false
+  },
+  "efa62eaf54bad35b": {
+   "id": "efa62eaf54bad35b",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-ALC/2027-03-08/2027-03-12/1adults",
+   "titlu": "Alicante, Spania – 69€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-17T11:34:00+00:00",
+   "pret": 69.0,
+   "pret_afisat": "69€",
+   "destinatie": "Alicante, Spania",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "8–12 mar. 2027",
+   "data_plecare": "2027-03-08",
+   "data_intoarcere": "2027-03-12",
+   "radar": true,
+   "scor": 60,
+   "motive": [],
+   "vazut": "2026-12-18T02:47:47.775474+00:00",
+   "notifica": false
   }
  },
  "minime": {
@@ -70179,8 +70391,8 @@
    "ts": "2026-12-10T20:20:00.630657+00:00"
   },
   "albania|pachet|BUH": {
-   "pret": 146.0,
-   "ts": "2026-12-10T20:20:00.630661+00:00"
+   "pret": 139.0,
+   "ts": "2026-12-18T02:47:48.488535+00:00"
   },
   "pret|zbor|BUH": {
    "pret": 621.0,
