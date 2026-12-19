@@ -72468,6 +72468,62 @@
    "motive": [],
    "vazut": "2026-12-19T18:54:19.948168+00:00",
    "notifica": false
+  },
+  "0ae54305798b278d": {
+   "id": "0ae54305798b278d",
+   "url": "https://tiptrip.ro/zboruri-ieftine-spre-sharm-el-sheikh-egipt/?utm_source=rss&utm_medium=rss&utm_campaign=zboruri-ieftine-spre-sharm-el-sheikh-egipt",
+   "titlu": "Zboruri ieftine spre SHARM EL SHEIKH, EGIPT de la 127€ dus-intors",
+   "sursa": "TipTrip",
+   "sursa_id": "tiptrip",
+   "publicat": "2026-12-19T15:00:00+00:00",
+   "pret": 127.0,
+   "pret_afisat": "127€",
+   "destinatie": "Sharm El Sheikh, Egipt",
+   "tip": "zbor",
+   "nopti": null,
+   "all_inclusive": false,
+   "distanta": "mediu",
+   "regiune": "africa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [
+    "Pegasus"
+   ],
+   "perioada": "ianuarie – februarie 2027",
+   "scor": 79,
+   "motive": [],
+   "vazut": "2026-12-19T21:59:21.978627+00:00"
+  },
+  "b782c4860727ee11": {
+   "id": "b782c4860727ee11",
+   "url": "https://tiptrip.ro/vacanta-in-spania-malaga-2/?utm_source=rss&utm_medium=rss&utm_campaign=vacanta-in-spania-malaga-2",
+   "titlu": "Vacanta in MALAGA, SPANIA – 207€: zboruri + 6 nopti de cazare",
+   "sursa": "TipTrip",
+   "sursa_id": "tiptrip",
+   "publicat": "2026-12-19T14:09:00+00:00",
+   "pret": 207.0,
+   "pret_afisat": "207€",
+   "destinatie": "Malaga, Spania",
+   "tip": "pachet",
+   "nopti": 6,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "ianuarie 2027",
+   "scor": 69,
+   "motive": [
+    "preț mai mic decât în ultimele 30 de zile (înainte 239€)"
+   ],
+   "vazut": "2026-12-19T21:59:21.980384+00:00"
   }
  },
  "minime": {
@@ -73476,8 +73532,8 @@
    "ts": "2026-11-28T01:29:36.629589+00:00"
   },
   "malaga|pachet|BUH": {
-   "pret": 239.0,
-   "ts": "2026-11-28T01:29:36.629628+00:00"
+   "pret": 207.0,
+   "ts": "2026-12-19T21:59:34.618289+00:00"
   },
   "abu dhabi|zbor|CND": {
    "pret": 354.0,
@@ -74338,6 +74394,10 @@
   "wrocaw|zbor|CND": {
    "pret": 117.0,
    "ts": "2026-12-19T14:44:01.447627+00:00"
+  },
+  "sharm el sheikh|zbor|BUH": {
+   "pret": 127.0,
+   "ts": "2026-12-19T21:59:34.618272+00:00"
   }
  },
  "surse_vazute": [
