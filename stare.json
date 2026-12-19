@@ -72313,6 +72313,161 @@
    ],
    "vazut": "2026-12-19T14:44:01.447444+00:00",
    "notifica": false
+  },
+  "c654467a048b4a59": {
+   "id": "c654467a048b4a59",
+   "url": "https://tiptrip.ro/vacanta-in-phuket-thailanda-5/?utm_source=rss&utm_medium=rss&utm_campaign=vacanta-in-phuket-thailanda-5",
+   "titlu": "Vacanta in PHUKET, THAILANDA – doar 689€: zboruri + cazare 9 nopti",
+   "sursa": "TipTrip",
+   "sursa_id": "tiptrip",
+   "publicat": "2026-12-18T00:09:00+00:00",
+   "pret": 689.0,
+   "pret_afisat": "689€",
+   "destinatie": "Phuket, Thailanda",
+   "tip": "pachet",
+   "nopti": 9,
+   "all_inclusive": false,
+   "distanta": "lung",
+   "regiune": "asia",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "martie 2027",
+   "scor": 66,
+   "motive": [],
+   "vazut": "2026-12-19T18:54:09.628967+00:00",
+   "notificat": true
+  },
+  "7ab14ccde7b318f3": {
+   "id": "7ab14ccde7b318f3",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-LTN/2027-03-10/2027-03-13/1adults",
+   "titlu": "Londra, Marea Britanie – 50€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-19T15:25:00+00:00",
+   "pret": 50.0,
+   "pret_afisat": "50€",
+   "destinatie": "Londra, Marea Britanie",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "10–13 mar. 2027",
+   "data_plecare": "2027-03-10",
+   "data_intoarcere": "2027-03-13",
+   "radar": true,
+   "scor": 81,
+   "motive": [],
+   "vazut": "2026-12-19T18:54:19.944647+00:00",
+   "notifica": false
+  },
+  "fbe225e8dad0c16b": {
+   "id": "fbe225e8dad0c16b",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-RBA/2027-02-13/2027-02-20/1adults",
+   "titlu": "Rabat, Maroc – 80€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-18T17:48:00+00:00",
+   "pret": 80.0,
+   "pret_afisat": "80€",
+   "destinatie": "Rabat, Maroc",
+   "tip": "zbor",
+   "nopti": 7,
+   "all_inclusive": false,
+   "distanta": "mediu",
+   "regiune": "africa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [],
+   "perioada": "13–20 feb. 2027",
+   "data_plecare": "2027-02-13",
+   "data_intoarcere": "2027-02-20",
+   "radar": true,
+   "scor": 99,
+   "motive": [],
+   "vazut": "2026-12-19T18:54:19.945787+00:00",
+   "notifica": false
+  },
+  "aa2fbc89fd84fe0d": {
+   "id": "aa2fbc89fd84fe0d",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-SHJ/2026-12-22/2026-12-26/1adults",
+   "titlu": "Sharjah, Emiratele Arabe Unite – 396€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-19T10:43:00+00:00",
+   "pret": 396.0,
+   "pret_afisat": "396€",
+   "destinatie": "Sharjah, Emiratele Arabe Unite",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "mediu",
+   "regiune": "asia",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [],
+   "perioada": "22–26 dec. 2026",
+   "data_plecare": "2026-12-22",
+   "data_intoarcere": "2026-12-26",
+   "radar": true,
+   "scor": 0,
+   "motive": [],
+   "vazut": "2026-12-19T18:54:19.947281+00:00",
+   "notifica": false
+  },
+  "27009fe498efb751": {
+   "id": "27009fe498efb751",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-NRT/2027-02-06/2027-02-16/1adults",
+   "titlu": "Tokyo, Japonia – 754€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-10T12:33:00+00:00",
+   "pret": 754.0,
+   "pret_afisat": "754€",
+   "destinatie": "Tokyo, Japonia",
+   "tip": "zbor",
+   "nopti": 10,
+   "all_inclusive": false,
+   "distanta": "lung",
+   "regiune": "asia",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Etihad Airways"
+   ],
+   "perioada": "6–16 feb. 2027",
+   "data_plecare": "2027-02-06",
+   "data_intoarcere": "2027-02-16",
+   "radar": true,
+   "scor": 26,
+   "motive": [],
+   "vazut": "2026-12-19T18:54:19.948168+00:00",
+   "notifica": false
   }
  },
  "minime": {
@@ -73801,8 +73956,8 @@
    "ts": "2026-12-06T16:37:40.886530+00:00"
   },
   "phuket|pachet|BUH": {
-   "pret": 708.0,
-   "ts": "2026-12-06T16:37:40.886597+00:00"
+   "pret": 689.0,
+   "ts": "2026-12-19T18:54:20.173447+00:00"
   },
   "monastir|zbor|CND": {
    "pret": 652.0,
@@ -74069,8 +74224,8 @@
    "ts": "2026-12-14T11:02:10.862003+00:00"
   },
   "rabat|zbor|BUH": {
-   "pret": 81.0,
-   "ts": "2026-12-18T15:42:06.764322+00:00"
+   "pret": 80.0,
+   "ts": "2026-12-19T18:54:20.173426+00:00"
   },
   "londra|pachet|BUH": {
    "pret": 104.0,
