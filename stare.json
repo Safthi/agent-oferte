@@ -76127,7 +76127,10 @@
    "scor": 67,
    "motive": [],
    "vazut": "2026-12-21T02:43:49.968500+00:00",
-   "notifica": false
+   "notifica": false,
+   "si_pe": [
+    "TipTrip"
+   ]
   },
   "c20676a9583f00e6": {
    "id": "c20676a9583f00e6",
@@ -82442,6 +82445,1187 @@
    "motive": [],
    "vazut": "2026-12-23T20:33:56.647514+00:00",
    "notifica": false
+  },
+  "252d3c176b1e3bd3": {
+   "id": "252d3c176b1e3bd3",
+   "url": "https://calatorfaralimite.ro/o-saptamana-in-maroc-155eur-zbor-si-cazare-2/",
+   "titlu": "O săptămână în MAROC 155€ zbor și cazare",
+   "sursa": "Călător fără limite",
+   "sursa_id": "calatorfaralimite",
+   "publicat": "2026-12-24T00:26:35+00:00",
+   "pret": 155.0,
+   "pret_afisat": "155€",
+   "destinatie": "Maroc",
+   "tip": "pachet",
+   "nopti": 7,
+   "all_inclusive": false,
+   "distanta": "mediu",
+   "regiune": "africa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "24-31 Ian 2027",
+   "scor": 100,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:38.097773+00:00",
+   "notificat": true
+  },
+  "40a57b1e73c4bee9": {
+   "id": "40a57b1e73c4bee9",
+   "url": "https://tiptrip.ro/zboruri-ieftine-catre-malaga-spania/?utm_source=rss&utm_medium=rss&utm_campaign=zboruri-ieftine-catre-malaga-spania",
+   "titlu": "Zboruri ieftine catre MALAGA, SPANIA de la 61€ dus-intors",
+   "sursa": "TipTrip",
+   "sursa_id": "tiptrip",
+   "publicat": "2026-12-23T22:02:00+00:00",
+   "pret": 61.0,
+   "pret_afisat": "61€",
+   "destinatie": "Malaga, Spania",
+   "tip": "zbor",
+   "nopti": null,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [
+    "Wizz Air",
+    "Ryanair"
+   ],
+   "perioada": "ianuarie – februarie 2027",
+   "scor": 66,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:39.186106+00:00",
+   "duplicat_al": "51e8dcc0d55f50b4"
+  },
+  "f3322be367c971aa": {
+   "id": "f3322be367c971aa",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-BGY/2027-04-18/2027-04-20/1adults",
+   "titlu": "Milano, Italia – 28€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T11:40:00+00:00",
+   "pret": 28.0,
+   "pret_afisat": "28€",
+   "destinatie": "Milano, Italia",
+   "tip": "zbor",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "18–20 apr. 2027",
+   "data_plecare": "2027-04-18",
+   "data_intoarcere": "2027-04-20",
+   "radar": true,
+   "scor": 100,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.648418+00:00",
+   "notifica": false
+  },
+  "67e42d004ecca68e": {
+   "id": "67e42d004ecca68e",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-PSA/2027-02-12/2027-02-15/1adults",
+   "titlu": "Pisa, Italia – 36€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T19:31:00+00:00",
+   "pret": 36.0,
+   "pret_afisat": "36€",
+   "destinatie": "Pisa, Italia",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "12–15 feb. 2027",
+   "data_plecare": "2027-02-12",
+   "data_intoarcere": "2027-02-15",
+   "radar": true,
+   "scor": 96,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.649240+00:00",
+   "notifica": false
+  },
+  "3b92b2482d6b7a7f": {
+   "id": "3b92b2482d6b7a7f",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-BLL/2027-01-28/2027-02-01/1adults",
+   "titlu": "Billund, Danemarca – 36€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T22:25:00+00:00",
+   "pret": 36.0,
+   "pret_afisat": "36€",
+   "destinatie": "Billund, Danemarca",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "28 ian. – 1 feb. 2027",
+   "data_plecare": "2027-01-28",
+   "data_intoarcere": "2027-02-01",
+   "radar": true,
+   "scor": 96,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.649375+00:00",
+   "notifica": false
+  },
+  "9b888963ccbcf0f9": {
+   "id": "9b888963ccbcf0f9",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/BBU-ARN/2027-05-06/2027-05-11/1adults",
+   "titlu": "Stockholm, Suedia – 47€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T17:38:00+00:00",
+   "pret": 47.0,
+   "pret_afisat": "47€",
+   "destinatie": "Stockholm, Suedia",
+   "tip": "zbor",
+   "nopti": 5,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "BBU",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "6–11 mai 2027",
+   "data_plecare": "2027-05-06",
+   "data_intoarcere": "2027-05-11",
+   "radar": true,
+   "scor": 84,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.650410+00:00",
+   "notifica": false
+  },
+  "4d585d103fa61d8a": {
+   "id": "4d585d103fa61d8a",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/BBU-HHN/2027-02-20/2027-02-23/1adults",
+   "titlu": "Frankfurt, Germania – 49€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T16:25:00+00:00",
+   "pret": 49.0,
+   "pret_afisat": "49€",
+   "destinatie": "Frankfurt, Germania",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "BBU",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "20–23 feb. 2027",
+   "data_plecare": "2027-02-20",
+   "data_intoarcere": "2027-02-23",
+   "radar": true,
+   "scor": 82,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.650601+00:00",
+   "notifica": false
+  },
+  "338c93f88be4fd4b": {
+   "id": "338c93f88be4fd4b",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/BBU-HHN/2027-02-02/2027-02-06/1adults",
+   "titlu": "Frankfurt Hahn, Germania – 49€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T16:36:00+00:00",
+   "pret": 49.0,
+   "pret_afisat": "49€",
+   "destinatie": "Frankfurt Hahn, Germania",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "BBU",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "2–6 feb. 2027",
+   "data_plecare": "2027-02-02",
+   "data_intoarcere": "2027-02-06",
+   "radar": true,
+   "scor": 92,
+   "motive": [
+    "preț mai mic decât în ultimele 30 de zile (înainte 59€)"
+   ],
+   "vazut": "2026-12-24T00:43:47.650670+00:00",
+   "notifica": true,
+   "notificat": true
+  },
+  "60f12521dd98f29a": {
+   "id": "60f12521dd98f29a",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-SKG/2027-01-08/2027-01-11/1adults",
+   "titlu": "Salonic, Grecia – 50€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T20:28:00+00:00",
+   "pret": 50.0,
+   "pret_afisat": "50€",
+   "destinatie": "Salonic, Grecia",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Ryanair"
+   ],
+   "perioada": "8–11 ian. 2027",
+   "data_plecare": "2027-01-08",
+   "data_intoarcere": "2027-01-11",
+   "radar": true,
+   "scor": 81,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.650972+00:00",
+   "notifica": false
+  },
+  "37c399616b1f8a9a": {
+   "id": "37c399616b1f8a9a",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/BBU-GRO/2027-02-05/2027-02-07/1adults",
+   "titlu": "Barcelona Girona, Spania – 55€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T21:48:00+00:00",
+   "pret": 55.0,
+   "pret_afisat": "55€",
+   "destinatie": "Barcelona Girona, Spania",
+   "tip": "zbor",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "BBU",
+   "companii": [
+    "Ryanair"
+   ],
+   "perioada": "5–7 feb. 2027",
+   "data_plecare": "2027-02-05",
+   "data_intoarcere": "2027-02-07",
+   "radar": true,
+   "scor": 75,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.651383+00:00",
+   "notifica": false
+  },
+  "e93fbb09718b7239": {
+   "id": "e93fbb09718b7239",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-VLC/2027-01-16/2027-01-19/1adults",
+   "titlu": "Valencia, Spania – 69€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T08:54:00+00:00",
+   "pret": 69.0,
+   "pret_afisat": "69€",
+   "destinatie": "Valencia, Spania",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "16–19 ian. 2027",
+   "data_plecare": "2027-01-16",
+   "data_intoarcere": "2027-01-19",
+   "radar": true,
+   "scor": 60,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.652315+00:00",
+   "notifica": false
+  },
+  "82b2c22bcb8f363c": {
+   "id": "82b2c22bcb8f363c",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-CFU/2027-06-07/2027-06-10/1adults",
+   "titlu": "Corfu, Grecia – 75€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-22T10:31:00+00:00",
+   "pret": 75.0,
+   "pret_afisat": "75€",
+   "destinatie": "Corfu, Grecia",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "7–10 iun. 2027",
+   "data_plecare": "2027-06-07",
+   "data_intoarcere": "2027-06-10",
+   "radar": true,
+   "scor": 53,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.652677+00:00",
+   "notifica": true
+  },
+  "d69c800a3263ab39": {
+   "id": "d69c800a3263ab39",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-JSI/2027-06-06/2027-06-09/1adults",
+   "titlu": "Skiathos, Grecia – 79€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T07:06:00+00:00",
+   "pret": 79.0,
+   "pret_afisat": "79€",
+   "destinatie": "Skiathos, Grecia",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Ryanair"
+   ],
+   "perioada": "6–9 iun. 2027",
+   "data_plecare": "2027-06-06",
+   "data_intoarcere": "2027-06-09",
+   "radar": true,
+   "scor": 49,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.653073+00:00",
+   "notifica": true
+  },
+  "c4dac522d836bd63": {
+   "id": "c4dac522d836bd63",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-BCN/2027-01-19/2027-01-23/1adults",
+   "titlu": "Barcelona, Spania – 81€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T20:39:00+00:00",
+   "pret": 81.0,
+   "pret_afisat": "81€",
+   "destinatie": "Barcelona, Spania",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "19–23 ian. 2027",
+   "data_plecare": "2027-01-19",
+   "data_intoarcere": "2027-01-23",
+   "radar": true,
+   "scor": 46,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.653160+00:00",
+   "notifica": false
+  },
+  "5d4725d6a31d28dd": {
+   "id": "5d4725d6a31d28dd",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-SSH/2027-03-03/2027-03-10/1adults",
+   "titlu": "Sharm el-Sheikh, Egipt – 93€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T16:33:00+00:00",
+   "pret": 93.0,
+   "pret_afisat": "93€",
+   "destinatie": "Sharm el-Sheikh, Egipt",
+   "tip": "zbor",
+   "nopti": 7,
+   "all_inclusive": false,
+   "distanta": "mediu",
+   "regiune": "africa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [],
+   "perioada": "3–10 mar. 2027",
+   "data_plecare": "2027-03-03",
+   "data_intoarcere": "2027-03-10",
+   "radar": true,
+   "scor": 94,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.653915+00:00",
+   "notifica": false
+  },
+  "83f2bc5c5cf7b0a7": {
+   "id": "83f2bc5c5cf7b0a7",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-CHQ/2027-06-10/2027-06-13/1adults",
+   "titlu": "Chania (Creta), Grecia – 96€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T00:53:00+00:00",
+   "pret": 96.0,
+   "pret_afisat": "96€",
+   "destinatie": "Chania (Creta), Grecia",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Ryanair"
+   ],
+   "perioada": "10–13 iun. 2027",
+   "data_plecare": "2027-06-10",
+   "data_intoarcere": "2027-06-13",
+   "radar": true,
+   "scor": 30,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.654064+00:00",
+   "notifica": true
+  },
+  "ae3d8e2ef7fcb232": {
+   "id": "ae3d8e2ef7fcb232",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-JMK/2027-06-21/2027-06-25/1adults",
+   "titlu": "Mykonos, Grecia – 104€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T18:00:00+00:00",
+   "pret": 104.0,
+   "pret_afisat": "104€",
+   "destinatie": "Mykonos, Grecia",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "21–25 iun. 2027",
+   "data_plecare": "2027-06-21",
+   "data_intoarcere": "2027-06-25",
+   "radar": true,
+   "scor": 21,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.654262+00:00",
+   "notifica": false
+  },
+  "84ddaf6bbd2b177a": {
+   "id": "84ddaf6bbd2b177a",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-LIS/2027-02-13/2027-02-16/1adults",
+   "titlu": "Lisabona, Portugalia – 106€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T08:42:00+00:00",
+   "pret": 106.0,
+   "pret_afisat": "106€",
+   "destinatie": "Lisabona, Portugalia",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "13–16 feb. 2027",
+   "data_plecare": "2027-02-13",
+   "data_intoarcere": "2027-02-16",
+   "radar": true,
+   "scor": 19,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.654387+00:00",
+   "notifica": false
+  },
+  "8a926290e0ec7d2a": {
+   "id": "8a926290e0ec7d2a",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-ZTH/2027-06-20/2027-06-23/1adults",
+   "titlu": "Zakynthos, Grecia – 112€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T17:07:00+00:00",
+   "pret": 112.0,
+   "pret_afisat": "112€",
+   "destinatie": "Zakynthos, Grecia",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "20–23 iun. 2027",
+   "data_plecare": "2027-06-20",
+   "data_intoarcere": "2027-06-23",
+   "radar": true,
+   "scor": 12,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.654512+00:00",
+   "notifica": true
+  },
+  "6534d369a2ae1325": {
+   "id": "6534d369a2ae1325",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-JFK/2027-02-11/2027-02-24/1adults",
+   "titlu": "New York, SUA – 424€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T13:33:00+00:00",
+   "pret": 424.0,
+   "pret_afisat": "424€",
+   "destinatie": "New York, SUA",
+   "tip": "zbor",
+   "nopti": 13,
+   "all_inclusive": false,
+   "distanta": "lung",
+   "regiune": "america_n",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [],
+   "perioada": "11–24 feb. 2027",
+   "data_plecare": "2027-02-11",
+   "data_intoarcere": "2027-02-24",
+   "radar": true,
+   "scor": 73,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.656127+00:00",
+   "notifica": false
+  },
+  "ffaf51433e3281b2": {
+   "id": "ffaf51433e3281b2",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-ZNZ/2027-01-07/2027-01-17/1adults",
+   "titlu": "Zanzibar, Tanzania – 550€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T21:08:00+00:00",
+   "pret": 550.0,
+   "pret_afisat": "550€",
+   "destinatie": "Zanzibar, Tanzania",
+   "tip": "zbor",
+   "nopti": 10,
+   "all_inclusive": false,
+   "distanta": "lung",
+   "regiune": "africa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [],
+   "perioada": "7–17 ian. 2027",
+   "data_plecare": "2027-01-07",
+   "data_intoarcere": "2027-01-17",
+   "radar": true,
+   "scor": 55,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.656874+00:00",
+   "notifica": false
+  },
+  "3d785d1086d7c0c7": {
+   "id": "3d785d1086d7c0c7",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-SDU/2027-04-01/2027-04-14/1adults",
+   "titlu": "Rio de Janeiro, Brazilia – 792€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T09:42:00+00:00",
+   "pret": 792.0,
+   "pret_afisat": "792€",
+   "destinatie": "Rio de Janeiro, Brazilia",
+   "tip": "zbor",
+   "nopti": 13,
+   "all_inclusive": false,
+   "distanta": "lung",
+   "regiune": "america_s",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [],
+   "perioada": "1–14 apr. 2027",
+   "data_plecare": "2027-04-01",
+   "data_intoarcere": "2027-04-14",
+   "radar": true,
+   "scor": 21,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.657897+00:00",
+   "notifica": false
+  },
+  "68929571700b55bc": {
+   "id": "68929571700b55bc",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-CFU/2027-06-21/2027-06-24/1adults",
+   "titlu": "Corfu, Grecia – 96€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-20T03:45:00+00:00",
+   "pret": 96.0,
+   "pret_afisat": "96€",
+   "destinatie": "Corfu, Grecia",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [],
+   "perioada": "21–24 iun. 2027",
+   "data_plecare": "2027-06-21",
+   "data_intoarcere": "2027-06-24",
+   "radar": true,
+   "scor": 27,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.658022+00:00",
+   "notifica": false
+  },
+  "4a0d13127d53e3fe": {
+   "id": "4a0d13127d53e3fe",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-JMK/2027-06-23/2027-06-25/1adults",
+   "titlu": "Mykonos, Grecia – 100€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-21T22:02:00+00:00",
+   "pret": 100.0,
+   "pret_afisat": "100€",
+   "destinatie": "Mykonos, Grecia",
+   "tip": "zbor",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [],
+   "perioada": "23–25 iun. 2027",
+   "data_plecare": "2027-06-23",
+   "data_intoarcere": "2027-06-25",
+   "radar": true,
+   "scor": 22,
+   "motive": [],
+   "vazut": "2026-12-24T00:43:47.658111+00:00",
+   "notifica": false
+  },
+  "35ce90c81dd2bed4": {
+   "id": "35ce90c81dd2bed4",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-LTN/2027-02-05/2027-02-08/1adults",
+   "titlu": "Londra, Marea Britanie – 62€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-23T15:44:00+00:00",
+   "pret": 62.0,
+   "pret_afisat": "62€",
+   "destinatie": "Londra, Marea Britanie",
+   "tip": "zbor",
+   "nopti": 3,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "5–8 feb. 2027",
+   "data_plecare": "2027-02-05",
+   "data_intoarcere": "2027-02-08",
+   "radar": true,
+   "scor": 77,
+   "motive": [
+    "plecare din Constanța"
+   ],
+   "vazut": "2026-12-24T00:43:47.953800+00:00",
+   "notifica": false
+  },
+  "c587a7b8d316cd1b": {
+   "id": "c587a7b8d316cd1b",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-MAD/2027-01-13/2027-01-17/1adults",
+   "titlu": "Madrid, Spania – 94€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-23T19:28:00+00:00",
+   "pret": 94.0,
+   "pret_afisat": "94€",
+   "destinatie": "Madrid, Spania",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [],
+   "perioada": "13–17 ian. 2027",
+   "data_plecare": "2027-01-13",
+   "data_intoarcere": "2027-01-17",
+   "radar": true,
+   "scor": 49,
+   "motive": [
+    "plecare din Constanța",
+    "preț mai mic decât în ultimele 30 de zile (înainte 138€)"
+   ],
+   "vazut": "2026-12-24T00:43:47.954187+00:00",
+   "notifica": true
+  },
+  "edd1bda5de459225": {
+   "id": "edd1bda5de459225",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-WMI/2027-01-13/2027-01-17/1adults",
+   "titlu": "Varșovia, Polonia – 103€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-23T21:20:00+00:00",
+   "pret": 103.0,
+   "pret_afisat": "103€",
+   "destinatie": "Varșovia, Polonia",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [],
+   "perioada": "13–17 ian. 2027",
+   "data_plecare": "2027-01-13",
+   "data_intoarcere": "2027-01-17",
+   "radar": true,
+   "scor": 39,
+   "motive": [
+    "plecare din Constanța",
+    "preț mai mic decât în ultimele 30 de zile (înainte 122€)"
+   ],
+   "vazut": "2026-12-24T00:43:47.954410+00:00",
+   "notifica": true
+  },
+  "13405ced2c5694e0": {
+   "id": "13405ced2c5694e0",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-BUD/2027-03-10/2027-03-14/1adults",
+   "titlu": "Budapesta, Ungaria – 123€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-21T08:54:00+00:00",
+   "pret": 123.0,
+   "pret_afisat": "123€",
+   "destinatie": "Budapesta, Ungaria",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [],
+   "perioada": "10–14 mar. 2027",
+   "data_plecare": "2027-03-10",
+   "data_intoarcere": "2027-03-14",
+   "radar": true,
+   "scor": 7,
+   "motive": [
+    "plecare din Constanța"
+   ],
+   "vazut": "2026-12-24T00:43:47.955182+00:00",
+   "notifica": false
+  },
+  "2420f6394f5bb236": {
+   "id": "2420f6394f5bb236",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-ARN/2027-01-13/2027-01-17/1adults",
+   "titlu": "Stockholm, Suedia – 134€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-23T19:32:00+00:00",
+   "pret": 134.0,
+   "pret_afisat": "134€",
+   "destinatie": "Stockholm, Suedia",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [],
+   "perioada": "13–17 ian. 2027",
+   "data_plecare": "2027-01-13",
+   "data_intoarcere": "2027-01-17",
+   "radar": true,
+   "scor": 10,
+   "motive": [
+    "plecare din Constanța",
+    "preț mai mic decât în ultimele 30 de zile (înainte 240€)"
+   ],
+   "vazut": "2026-12-24T00:43:47.955305+00:00",
+   "notifica": true
+  },
+  "6a7f97a612a612be": {
+   "id": "6a7f97a612a612be",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-BEY/2027-01-13/2027-01-17/1adults",
+   "titlu": "Beirut, Liban – 271€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-23T19:35:00+00:00",
+   "pret": 271.0,
+   "pret_afisat": "271€",
+   "destinatie": "Beirut, Liban",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "mediu",
+   "regiune": "asia",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [],
+   "perioada": "13–17 ian. 2027",
+   "data_plecare": "2027-01-13",
+   "data_intoarcere": "2027-01-17",
+   "radar": true,
+   "scor": 28,
+   "motive": [
+    "plecare din Constanța"
+   ],
+   "vazut": "2026-12-24T00:43:47.956731+00:00",
+   "notifica": false
+  },
+  "d0a9d095b08284b0": {
+   "id": "d0a9d095b08284b0",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-SJJ/2027-01-13/2027-01-17/1adults",
+   "titlu": "Sarajevo, Bosnia și Herțegovina – 279€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-23T12:06:00+00:00",
+   "pret": 279.0,
+   "pret_afisat": "279€",
+   "destinatie": "Sarajevo, Bosnia și Herțegovina",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [],
+   "perioada": "13–17 ian. 2027",
+   "data_plecare": "2027-01-13",
+   "data_intoarcere": "2027-01-17",
+   "radar": true,
+   "scor": 0,
+   "motive": [
+    "plecare din Constanța"
+   ],
+   "vazut": "2026-12-24T00:43:47.956882+00:00",
+   "notifica": false
+  },
+  "325c66e8f7f11fdc": {
+   "id": "325c66e8f7f11fdc",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-TLL/2027-01-06/2027-01-10/1adults",
+   "titlu": "Tallinn, Estonia – 304€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-23T15:15:00+00:00",
+   "pret": 304.0,
+   "pret_afisat": "304€",
+   "destinatie": "Tallinn, Estonia",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [],
+   "perioada": "6–10 ian. 2027",
+   "data_plecare": "2027-01-06",
+   "data_intoarcere": "2027-01-10",
+   "radar": true,
+   "scor": 0,
+   "motive": [
+    "plecare din Constanța"
+   ],
+   "vazut": "2026-12-24T00:43:47.957343+00:00",
+   "notifica": false
+  },
+  "85feb7e303c44647": {
+   "id": "85feb7e303c44647",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-CAI/2027-02-22/2027-02-28/1adults",
+   "titlu": "Cairo, Egipt – 320€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-23T21:13:00+00:00",
+   "pret": 320.0,
+   "pret_afisat": "320€",
+   "destinatie": "Cairo, Egipt",
+   "tip": "zbor",
+   "nopti": 6,
+   "all_inclusive": false,
+   "distanta": "mediu",
+   "regiune": "africa",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [
+    "Turkish Airlines"
+   ],
+   "perioada": "22–28 feb. 2027",
+   "data_plecare": "2027-02-22",
+   "data_intoarcere": "2027-02-28",
+   "radar": true,
+   "scor": 7,
+   "motive": [
+    "plecare din Constanța"
+   ],
+   "vazut": "2026-12-24T00:43:47.957684+00:00",
+   "notifica": false
+  },
+  "fda6a2046d295e02": {
+   "id": "fda6a2046d295e02",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-DOH/2027-01-13/2027-01-17/1adults",
+   "titlu": "Doha, Qatar – 402€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-23T10:49:00+00:00",
+   "pret": 402.0,
+   "pret_afisat": "402€",
+   "destinatie": "Doha, Qatar",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "mediu",
+   "regiune": "asia",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [],
+   "perioada": "13–17 ian. 2027",
+   "data_plecare": "2027-01-13",
+   "data_intoarcere": "2027-01-17",
+   "radar": true,
+   "scor": 10,
+   "motive": [
+    "plecare din Constanța",
+    "preț mai mic decât în ultimele 30 de zile (înainte 464€)"
+   ],
+   "vazut": "2026-12-24T00:43:47.958298+00:00",
+   "notifica": true
+  },
+  "96031376dfd83310": {
+   "id": "96031376dfd83310",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-PQC/2027-03-03/2027-03-15/1adults",
+   "titlu": "Phú Quốc, Vietnam – 935€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-19T16:41:00+00:00",
+   "pret": 935.0,
+   "pret_afisat": "935€",
+   "destinatie": "Phú Quốc, Vietnam",
+   "tip": "zbor",
+   "nopti": 12,
+   "all_inclusive": false,
+   "distanta": "lung",
+   "regiune": "asia",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [],
+   "perioada": "3–15 mar. 2027",
+   "data_plecare": "2027-03-03",
+   "data_intoarcere": "2027-03-15",
+   "radar": true,
+   "scor": 20,
+   "motive": [
+    "plecare din Constanța",
+    "preț mai mic decât în ultimele 30 de zile (înainte 1125€)"
+   ],
+   "vazut": "2026-12-24T00:43:47.962433+00:00",
+   "notifica": true
+  },
+  "cf35f9ec06b3d83e": {
+   "id": "cf35f9ec06b3d83e",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/CND-BUQ/2027-01-06/2027-01-10/1adults",
+   "titlu": "Bulawayo, Zimbabwe – 1857€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_constanta",
+   "publicat": "2026-12-16T10:11:00+00:00",
+   "pret": 1857.0,
+   "pret_afisat": "1857€",
+   "destinatie": "Bulawayo, Zimbabwe",
+   "tip": "zbor",
+   "nopti": 4,
+   "all_inclusive": false,
+   "distanta": "lung",
+   "regiune": "africa",
+   "direct": false,
+   "plecari": [
+    "CND"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "CND",
+   "companii": [
+    "Turkish Airlines"
+   ],
+   "perioada": "6–10 ian. 2027",
+   "data_plecare": "2027-01-06",
+   "data_intoarcere": "2027-01-10",
+   "radar": true,
+   "scor": 0,
+   "motive": [
+    "plecare din Constanța"
+   ],
+   "vazut": "2026-12-24T00:43:47.962907+00:00",
+   "notifica": true
   }
  },
  "minime": {
@@ -82822,8 +84006,8 @@
    "ts": "2026-12-16T03:54:08.473259+00:00"
   },
   "frankfurt hahn|zbor|BUH": {
-   "pret": 59.0,
-   "ts": "2026-11-27T00:04:24.270595+00:00"
+   "pret": 49.0,
+   "ts": "2026-12-24T00:43:47.964679+00:00"
   },
   "lyon|zbor|BUH": {
    "pret": 54.0,
@@ -83098,8 +84282,8 @@
    "ts": "2026-12-20T23:40:53.282635+00:00"
   },
   "varsovia|zbor|CND": {
-   "pret": 122.0,
-   "ts": "2026-12-05T01:17:27.462374+00:00"
+   "pret": 103.0,
+   "ts": "2026-12-24T00:43:47.964848+00:00"
   },
   "bruxelles|zbor|CND": {
    "pret": 132.0,
@@ -83126,8 +84310,8 @@
    "ts": "2026-12-23T14:59:41.922141+00:00"
   },
   "madrid|zbor|CND": {
-   "pret": 138.0,
-   "ts": "2026-12-01T20:51:02.353492+00:00"
+   "pret": 94.0,
+   "ts": "2026-12-24T00:43:47.964794+00:00"
   },
   "chisinau|zbor|CND": {
    "pret": 222.0,
@@ -83146,8 +84330,8 @@
    "ts": "2026-11-24T11:50:45.500905+00:00"
   },
   "stockholm|zbor|CND": {
-   "pret": 240.0,
-   "ts": "2026-11-24T11:50:45.500941+00:00"
+   "pret": 134.0,
+   "ts": "2026-12-24T00:43:47.964916+00:00"
   },
   "belgrad|zbor|CND": {
    "pret": 216.0,
@@ -83238,8 +84422,8 @@
    "ts": "2026-12-05T01:17:27.462422+00:00"
   },
   "doha|zbor|CND": {
-   "pret": 464.0,
-   "ts": "2026-11-24T11:50:45.501816+00:00"
+   "pret": 402.0,
+   "ts": "2026-12-24T00:43:47.964990+00:00"
   },
   "kuweit|zbor|CND": {
    "pret": 481.0,
@@ -84286,8 +85470,8 @@
    "ts": "2026-12-17T23:48:37.637389+00:00"
   },
   "phu quoc|zbor|CND": {
-   "pret": 1125.0,
-   "ts": "2026-12-17T23:48:37.637429+00:00"
+   "pret": 935.0,
+   "ts": "2026-12-24T00:43:47.965062+00:00"
   },
   "oferta fulger|zbor|BUH": {
    "pret": 24.0,
@@ -84392,6 +85576,26 @@
   "antananarivo|zbor|CND": {
    "pret": 1158.0,
    "ts": "2026-12-23T14:59:41.922313+00:00"
+  },
+  "corfu|zbor|BUH": {
+   "pret": 75.0,
+   "ts": "2026-12-24T00:43:47.964744+00:00"
+  },
+  "skiathos|zbor|BUH": {
+   "pret": 79.0,
+   "ts": "2026-12-24T00:43:47.964755+00:00"
+  },
+  "chania (creta)|zbor|BUH": {
+   "pret": 96.0,
+   "ts": "2026-12-24T00:43:47.964809+00:00"
+  },
+  "zakynthos|zbor|BUH": {
+   "pret": 112.0,
+   "ts": "2026-12-24T00:43:47.964889+00:00"
+  },
+  "bulawayo|zbor|CND": {
+   "pret": 1857.0,
+   "ts": "2026-12-24T00:43:47.965075+00:00"
   }
  },
  "surse_vazute": [
