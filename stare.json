@@ -91559,6 +91559,249 @@
    "motive": [],
    "vazut": "2026-12-27T17:58:02.667282+00:00",
    "notifica": false
+  },
+  "e9fa3ea9e3835258": {
+   "id": "e9fa3ea9e3835258",
+   "url": "https://tiptrip.ro/zboruri-dus-intors-catre-sevilia-spania-disponibile-incepand-cu-88-euro/?utm_source=rss&utm_medium=rss&utm_campaign=zboruri-dus-intors-catre-sevilia-spania-disponibile-incepand-cu-88-euro",
+   "titlu": "Zboruri dus-intors catre Sevilia, Spania – disponibile incepand cu 84 euro",
+   "sursa": "TipTrip",
+   "sursa_id": "tiptrip",
+   "publicat": "2026-12-27T15:53:00+00:00",
+   "pret": 84.0,
+   "pret_afisat": "84€",
+   "destinatie": "Sevilia",
+   "tip": "zbor",
+   "nopti": null,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [
+    "Wizz Air"
+   ],
+   "perioada": "ianuarie – aprilie 2027",
+   "scor": 50,
+   "motive": [
+    "preț mai mic decât în ultimele 30 de zile (înainte 90€)"
+   ],
+   "vazut": "2026-12-27T22:04:22.334134+00:00"
+  },
+  "7b51681fb060a901": {
+   "id": "7b51681fb060a901",
+   "url": "https://www.citybreak.club/city-break-santander/",
+   "titlu": "City Break Santander – 121€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-27T21:31:28+00:00",
+   "pret": 121.0,
+   "pret_afisat": "121€",
+   "destinatie": "Santander",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 57,
+   "motive": [],
+   "vazut": "2026-12-27T22:04:28.466370+00:00"
+  },
+  "eed8050d04c15a77": {
+   "id": "eed8050d04c15a77",
+   "url": "https://www.citybreak.club/city-break-munchen/",
+   "titlu": "City Break Munchen – 206€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-27T21:27:25+00:00",
+   "pret": 206.0,
+   "pret_afisat": "206€",
+   "destinatie": "Munchen",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Martie 2027",
+   "scor": 2,
+   "motive": [],
+   "vazut": "2026-12-27T22:04:28.467969+00:00"
+  },
+  "cc782c4045021152": {
+   "id": "cc782c4045021152",
+   "url": "https://www.citybreak.club/city-break-tel-aviv/",
+   "titlu": "City Break Tel Aviv – 220€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-27T21:22:43+00:00",
+   "pret": 220.0,
+   "pret_afisat": "220€",
+   "destinatie": "Tel Aviv",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "mediu",
+   "regiune": "asia",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 66,
+   "motive": [],
+   "vazut": "2026-12-27T22:04:28.469540+00:00"
+  },
+  "bac934a0c3192f7c": {
+   "id": "bac934a0c3192f7c",
+   "url": "https://www.citybreak.club/city-break-liverpool/",
+   "titlu": "City Break Liverpool – 116€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-27T21:21:42+00:00",
+   "pret": 116.0,
+   "pret_afisat": "116€",
+   "destinatie": "Liverpool",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 61,
+   "motive": [],
+   "vazut": "2026-12-27T22:04:28.471015+00:00"
+  },
+  "3f5e5cde1d6406e0": {
+   "id": "3f5e5cde1d6406e0",
+   "url": "https://www.citybreak.club/city-break-nisa/",
+   "titlu": "City Break Nisa – 113€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-27T21:21:14+00:00",
+   "pret": 113.0,
+   "pret_afisat": "113€",
+   "destinatie": "Nisa",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 62,
+   "motive": [],
+   "vazut": "2026-12-27T22:04:28.472411+00:00"
+  },
+  "925896a3f3a04cc2": {
+   "id": "925896a3f3a04cc2",
+   "url": "https://www.citybreak.club/city-break-pisa/",
+   "titlu": "City Break Pisa – 92€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-27T21:20:39+00:00",
+   "pret": 92.0,
+   "pret_afisat": "92€",
+   "destinatie": "Pisa",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 76,
+   "motive": [],
+   "vazut": "2026-12-27T22:04:28.473871+00:00"
+  },
+  "f62665337ff528fc": {
+   "id": "f62665337ff528fc",
+   "url": "https://www.citybreak.club/city-break-catania/",
+   "titlu": "City Break Catania – 92€, Zboruri Directe și Cazare",
+   "sursa": "CityBreak.club",
+   "sursa_id": "citybreak",
+   "publicat": "2026-12-27T21:19:51+00:00",
+   "pret": 92.0,
+   "pret_afisat": "92€",
+   "destinatie": "Catania",
+   "tip": "pachet",
+   "nopti": 2,
+   "all_inclusive": false,
+   "distanta": "europa",
+   "regiune": "europa",
+   "direct": true,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "companii": [],
+   "perioada": "Februarie 2027",
+   "scor": 76,
+   "motive": [],
+   "vazut": "2026-12-27T22:04:28.475377+00:00"
+  },
+  "a386445f983f373e": {
+   "id": "a386445f983f373e",
+   "url": "https://www.momondo.ro/in?a=kan_228065_592817&lc=ro&encoder=27_1&enc_pid=deeplinks&enc_lid=radar&url=/flight-search/OTP-COK/2027-03-13/2027-03-28/1adults",
+   "titlu": "Kochi (India), India – 513€ dus-întors",
+   "sursa": "Aventurescu Radar",
+   "sursa_id": "radar_bucuresti",
+   "publicat": "2026-12-23T10:52:00+00:00",
+   "pret": 513.0,
+   "pret_afisat": "513€",
+   "destinatie": "Kochi (India), India",
+   "tip": "zbor",
+   "nopti": 15,
+   "all_inclusive": false,
+   "distanta": "lung",
+   "regiune": "asia",
+   "direct": false,
+   "plecari": [
+    "BUH"
+   ],
+   "plecare_sigura": true,
+   "aeroport": "OTP",
+   "companii": [],
+   "perioada": "13–28 mar. 2027",
+   "data_plecare": "2027-03-13",
+   "data_intoarcere": "2027-03-28",
+   "radar": true,
+   "scor": 60,
+   "motive": [],
+   "vazut": "2026-12-27T22:04:32.149773+00:00",
+   "notifica": true
   }
  },
  "minime": {
@@ -93027,8 +93270,8 @@
    "ts": "2026-12-04T09:48:24.723139+00:00"
   },
   "sevilia|zbor|BUH": {
-   "pret": 90.0,
-   "ts": "2026-12-04T18:27:04.944542+00:00"
+   "pret": 84.0,
+   "ts": "2026-12-27T22:04:33.123903+00:00"
   },
   "armenia|pachet|BUH": {
    "pret": 130.0,
@@ -93565,6 +93808,34 @@
   "scotia|zbor|BUH": {
    "pret": 68.0,
    "ts": "2026-12-27T17:58:04.853661+00:00"
+  },
+  "catania|pachet|BUH": {
+   "pret": 92.0,
+   "ts": "2026-12-27T22:04:33.123919+00:00"
+  },
+  "nisa|pachet|BUH": {
+   "pret": 113.0,
+   "ts": "2026-12-27T22:04:33.123923+00:00"
+  },
+  "liverpool|pachet|BUH": {
+   "pret": 116.0,
+   "ts": "2026-12-27T22:04:33.123927+00:00"
+  },
+  "santander|pachet|BUH": {
+   "pret": 121.0,
+   "ts": "2026-12-27T22:04:33.123933+00:00"
+  },
+  "munchen|pachet|BUH": {
+   "pret": 206.0,
+   "ts": "2026-12-27T22:04:33.123937+00:00"
+  },
+  "tel aviv|pachet|BUH": {
+   "pret": 220.0,
+   "ts": "2026-12-27T22:04:33.123942+00:00"
+  },
+  "kochi (india)|zbor|BUH": {
+   "pret": 513.0,
+   "ts": "2026-12-27T22:04:33.123947+00:00"
   }
  },
  "surse_vazute": [
